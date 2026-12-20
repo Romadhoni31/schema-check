@@ -1,0 +1,13 @@
+.venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+data/*.csv
+data/*.tsv
+reports/*.json
+reports/*.md
+reports/*.log
+!data/.gitkeep
+!reports/.gitkeep

@@ -1,0 +1,16 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "schema-check"
+version = "0.1.0"
+description = "Column-level CSV/TSV contract validator CLI for Termux"
+requires-python = ">=3.10"
+dependencies = []
+
+[project.scripts]
+schema-check = "schema_check.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]

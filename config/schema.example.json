@@ -1,0 +1,8 @@
+{
+  "columns": {
+    "id": {"type": "int", "nullable": false, "unique": true, "min": 1},
+    "sku": {"type": "str", "nullable": false, "regex": "^[A-Z0-9_-]+$"},
+    "status": {"type": "str", "enum": ["OK", "WARN", "FAIL"]},
+    "qty": {"type": "float", "nullable": false, "min": 0}
+  }
+}
